@@ -1,0 +1,1084 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE ode SYSTEM "content.dtd">
+<ode xmlns="http://www.intef.es/xsd/ode" version="2.0">
+<userPreferences>
+  <userPreference>
+    <key>theme</key>
+    <value>base</value>
+  </userPreference>
+</userPreferences>
+<odeResources>
+  <odeResource>
+    <key>odeId</key>
+    <value>20260510125235QIKXUJ</value>
+  </odeResource>
+  <odeResource>
+    <key>odeVersionId</key>
+    <value>20260510125235YMNBOR</value>
+  </odeResource>
+  <odeResource>
+    <key>exe_version</key>
+    <value>4.0.0</value>
+  </odeResource>
+</odeResources>
+<odeProperties>
+  <odeProperty>
+    <key>pp_title</key>
+    <value>SdA Ecoferiantes</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_author</key>
+    <value>Gloria Díaz</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_description</key>
+    <value>Esta Situación de Aprendizaje tiene como objetivo que el alumnado comprenda la importancia del consumo responsable y el cuidado del medio ambiente a través de la organización de una feria sostenible en el centro educativo.
+El alumnado investigará sobre problemas ambientales actuales (contaminación, residuos, reciclaje), analizará hábitos de consumo y propondrá soluciones sostenibles aplicables a su entorno cercano. A partir de esta información, diseñarán un puesto para la feria en el que presentarán productos ecológicos, reciclados o ideas innovadoras.
+Desde el área de Lengua, desarrollarán habilidades de comprensión y expresión oral y escrita mediante la elaboración de carteles, folletos informativos y exposiciones orales. En Matemáticas, trabajarán con medidas, precios, presupuestos, gráficas sencillas y resolución de problemas relacionados con la organización de la feria. En Conocimiento del Medio, profundizarán en el respeto por el entorno, los recursos naturales y los Objetivos de Desarrollo Sostenible.
+El producto final será la organización y realización de una feria sostenible, acompañada de materiales informativos y presentaciones.</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_lang</key>
+    <value>es</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_license</key>
+    <value>creative commons: attribution - share alike 4.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_licenseUrl</key>
+    <value>https://creativecommons.org/licenses/by-sa/4.0/</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_theme</key>
+    <value>base</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_exelearning_version</key>
+    <value>v4.0.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_modified</key>
+    <value>1778409494761</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addExeLink</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addPagination</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addSearchBox</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addAccessibilityToolbar</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addMathJax</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>exportSource</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_globalFont</key>
+    <value>default</value>
+  </odeProperty>
+</odeProperties>
+<odeNavStructures>
+<odeNavStructure>
+  <odePageId>page-mozn3gda-69ujotxg3</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>1. ¡Comenzamos!</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>1. ¡Comenzamos!</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>1. ¡Comenzamos!</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mozn3gda-69ujotxg3</odePageId>
+      <odeBlockId>block-1778004504821-9w9r55ou4</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mozn3gda-69ujotxg3</odePageId>
+          <odeBlockId>block-1778004504821-9w9r55ou4</odeBlockId>
+          <odeIdeviceId>idevice-1778004504819-zyo5nvyka</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><img src="{{context_path}}/content/resources/Logo-Ecoferia-1.png" width="1358" height="933" alt="" />Bienvenidos a la SdA «<strong>Ecoferiantes</strong>». Durante las próximas semanas os convertiréis en investigadores y creadoras/es de soluciones sostenibles para mejorar el cuidado del planeta.</p>
+<p>A través de diferentes retos y actividades:</p>
+<ul>
+<li>Investigaréis problemas ambientales.</li>
+<li>Analizaréis hábitos de consumo.</li>
+<li>Diseñaréis propuestas sostenibles.</li>
+<li>Crearéis materiales digitales.</li>
+<li>Organizaréis una Ecoferia en el centro.</li>
+<li>El producto final será la <strong>creación y exposición de un stand sostenible</strong> donde presentaréis vuestras ideas, productos ecológicos e iniciativas relacionadas con el consumo responsable.</li>
+</ul>
+<p>Trabajaréis en equipo utilizando herramientas digitales como <strong>Padlet, Canva, Google Sheets, Genially y Google Forms.</strong></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778004504819-zyo5nvyka","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><img src=\"{{context_path}}/content/resources/Logo-Ecoferia-1.png\" width=\"1358\" height=\"933\" alt=\"\" />Bienvenidos a la SdA «<strong>Ecoferiantes</strong>». Durante las próximas semanas os convertiréis en investigadores y creadoras/es de soluciones sostenibles para mejorar el cuidado del planeta.</p>\n<p>A través de diferentes retos y actividades:</p>\n<ul>\n<li>Investigaréis problemas ambientales.</li>\n<li>Analizaréis hábitos de consumo.</li>\n<li>Diseñaréis propuestas sostenibles.</li>\n<li>Crearéis materiales digitales.</li>\n<li>Organizaréis una Ecoferia en el centro.</li>\n<li>El producto final será la <strong>creación y exposición de un stand sostenible</strong> donde presentaréis vuestras ideas, productos ecológicos e iniciativas relacionadas con el consumo responsable.</li>\n</ul>\n<p>Trabajaréis en equipo utilizando herramientas digitales como <strong>Padlet, Canva, Google Sheets, Genially y Google Forms.</strong></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mozn3gde-kho2o86j6</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>2. Guía didáctica.</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>2. Guía didáctica.</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>2. Guía didáctica.</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mozn3gde-kho2o86j6</odePageId>
+      <odeBlockId>block-1778004662619-d5opn13d4</odeBlockId>
+      <blockName>Datos generales</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mozn3gde-kho2o86j6</odePageId>
+          <odeBlockId>block-1778004662619-d5opn13d4</odeBlockId>
+          <odeIdeviceId>idevice-1778004662616-9epmcc3fz</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><strong>Título de la SdA:</strong> Ecoferiantes.<br /><strong>Centro de interés:</strong> Sostenibilidad y consumo responsable.<br /><strong>Curso:</strong> 6º de Educación Primaria.<br /><strong>Idioma:</strong> Castellano.<br /><strong>Trimestre:</strong> 3º trimestre.<br /><strong>Duración:</strong> 3 semanas.<br /><strong>Temporalización:</strong> 12 sesiones.<br /><strong>Áreas implicadas: </strong>Conocimiento del Medio, Lengua Castellana y Literatura, Matemáticas y Educación Artística.<br /><strong>Metodología: </strong>Aprendizaje Basado en Proyectos (ABP).<br /><strong>Espacios:</strong> Aula ordinaria, Aula TIC y espacio expositivo.<br /><strong>Agrupamientos:</strong> Individual, parejas, pequeño grupo y grupo clase.<br /><strong>Producto final: </strong>Exposición de un stand en la Ecoferia del centro.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778004662616-9epmcc3fz","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><strong>Título de la SdA:</strong> Ecoferiantes.<br /><strong>Centro de interés:</strong> Sostenibilidad y consumo responsable.<br /><strong>Curso:</strong> 6º de Educación Primaria.<br /><strong>Idioma:</strong> Castellano.<br /><strong>Trimestre:</strong> 3º trimestre.<br /><strong>Duración:</strong> 3 semanas.<br /><strong>Temporalización:</strong> 12 sesiones.<br /><strong>Áreas implicadas: </strong>Conocimiento del Medio, Lengua Castellana y Literatura, Matemáticas y Educación Artística.<br /><strong>Metodología: </strong>Aprendizaje Basado en Proyectos (ABP).<br /><strong>Espacios:</strong> Aula ordinaria, Aula TIC y espacio expositivo.<br /><strong>Agrupamientos:</strong> Individual, parejas, pequeño grupo y grupo clase.<br /><strong>Producto final: </strong>Exposición de un stand en la Ecoferia del centro.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mozn3gde-kho2o86j6</odePageId>
+      <odeBlockId>block-1778005006346-tter7u7xf</odeBlockId>
+      <blockName>Relación de tareas con criterios de evaluación.</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mozn3gde-kho2o86j6</odePageId>
+          <odeBlockId>block-1778005006346-tter7u7xf</odeBlockId>
+          <odeIdeviceId>idevice-1778005006344-lo1z5lpxq</odeIdeviceId>
+          <odeIdeviceTypeName>image-gallery</odeIdeviceTypeName>
+          <htmlView><![CDATA[<!-- Idevice Example template start -->
+<div class="exe-image-gallery-template">
+  <!-- Idevice content start -->
+  
+            <div class="imageGallery-IDevice">
+                <div class="imageGallery-body"><div id="imageContainer_0" class="imageContainer"> <a idevice-id="idevice-1778005006344-lo1z5lpxq" title="" href="{{context_path}}/content/resources/Diseño sin título.jpg" class="imageLink">  <div class="imageElement">   <img src="{{context_path}}/content/resources/Diseño sin título.jpg" height="128" width="128" title="" alt="" titlelink="" author="" authorlink="" license="" licenselink=""/>  </div> </a></div>
+                </div>
+            </div>
+  <!-- Idevice content end -->
+</div>
+<!-- Idevice Example template end -->]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778005006344-lo1z5lpxq","img_0":{"img":"{{context_path}}/content/resources/Diseño sin título.jpg","thumbnail":"{{context_path}}/content/resources/Diseño sin título.jpg","title":"","linktitle":"","author":"","linkauthor":"","license":""}}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mozn3gdh-exyurc1bw</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>3. Contextualización.</pageName>
+  <odeNavStructureOrder>2</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>3. Contextualización.</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>3. Contextualización.</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mozn3gdh-exyurc1bw</odePageId>
+      <odeBlockId>block-1778005963960-diivh2anl</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mozn3gdh-exyurc1bw</odePageId>
+          <odeBlockId>block-1778005963960-diivh2anl</odeBlockId>
+          <odeIdeviceId>idevice-1778005963958-truoyjpps</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>La presente SdA se desarrolla en 6º de Educación Primaria durante el tercer trimestre y parte de la temática: la sostenibilidad y el consumo responsable.</p>
+<p>El alumnado trabajará mediante metodologías activas y cooperativas para investigar problemas ambientales relacionados con:</p>
+<ul>
+<li>Contaminación.</li>
+<li>Residuos.</li>
+<li>Reciclaje.</li>
+<li>Consumo excesivo.</li>
+<li>Energías sostenibles.</li>
+</ul>
+<p>La propuesta conecta con situaciones reales y fomenta hábitos responsables dentro y fuera del centro educativo.</p>
+<p>Además, se favorece:</p>
+<p>- El trabajo cooperativo.<br />- La competencia digital.<br />- La creatividad.<br />- La conciencia ecológica.<br />- El aprendizaje significativo.<br /></p>
+<p>La SdA culmina con la organización de una Ecoferia donde el alumnado presentará públicamente sus propuestas sostenibles.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778005963958-truoyjpps","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>La presente SdA se desarrolla en 6º de Educación Primaria durante el tercer trimestre y parte de la temática: la sostenibilidad y el consumo responsable.</p>\n<p>El alumnado trabajará mediante metodologías activas y cooperativas para investigar problemas ambientales relacionados con:</p>\n<ul>\n<li>Contaminación.</li>\n<li>Residuos.</li>\n<li>Reciclaje.</li>\n<li>Consumo excesivo.</li>\n<li>Energías sostenibles.</li>\n</ul>\n<p>La propuesta conecta con situaciones reales y fomenta hábitos responsables dentro y fuera del centro educativo.</p>\n<p>Además, se favorece:</p>\n<p>- El trabajo cooperativo.<br />- La competencia digital.<br />- La creatividad.<br />- La conciencia ecológica.<br />- El aprendizaje significativo.<br /></p>\n<p>La SdA culmina con la organización de una Ecoferia donde el alumnado presentará públicamente sus propuestas sostenibles.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mozn3gdi-vqt6hflng</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>4. Objetivos y competencias.</pageName>
+  <odeNavStructureOrder>3</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>4. Objetivos y competencias.</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>4. Objetivos y competencias.</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>4. Objetivos y competencias.</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mozn3gdi-vqt6hflng</odePageId>
+      <odeBlockId>block-1778006110446-suzugfyby</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mozn3gdi-vqt6hflng</odePageId>
+          <odeBlockId>block-1778006110446-suzugfyby</odeBlockId>
+          <odeIdeviceId>idevice-1778006110443-qwmg811cy</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><strong>Objetivos: </strong></p>
+<ul>
+<li>Comprender problemas ambientales relacionados con el consumo.</li>
+<li>Promover hábitos sostenibles y responsables.</li>
+<li>Investigar utilizando fuentes fiables.</li>
+<li>Utilizar herramientas digitales para comunicar información.</li>
+<li>Diseñar materiales visuales y textos informativos.</li>
+<li>Trabajar de forma cooperativa.</li>
+<li>Desarrollar la creatividad y la iniciativa emprendedora.<br /><strong></strong></li>
+</ul>
+<p><strong>Competencias clave</strong><br />- Comunicación lingüística.</p>
+<p>- Competencia matemática y en ciencia, tecnología e ingeniería. </p>
+<p>- Competencia digital.</p>
+<p>- Competencia personal, social y de aprender a aprender. </p>
+<p>- Competencia ciudadana.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778006110443-qwmg811cy","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><strong>Objetivos: </strong></p>\n<ul>\n<li>Comprender problemas ambientales relacionados con el consumo.</li>\n<li>Promover hábitos sostenibles y responsables.</li>\n<li>Investigar utilizando fuentes fiables.</li>\n<li>Utilizar herramientas digitales para comunicar información.</li>\n<li>Diseñar materiales visuales y textos informativos.</li>\n<li>Trabajar de forma cooperativa.</li>\n<li>Desarrollar la creatividad y la iniciativa emprendedora.<br /><strong></strong></li>\n</ul>\n<p><strong>Competencias clave</strong><br />- Comunicación lingüística.</p>\n<p>- Competencia matemática y en ciencia, tecnología e ingeniería. </p>\n<p>- Competencia digital.</p>\n<p>- Competencia personal, social y de aprender a aprender. </p>\n<p>- Competencia ciudadana.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mozn3gdj-eqnomzcs0</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>5. Actividades.</pageName>
+  <odeNavStructureOrder>4</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>5. Actividades.</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>5. Actividades.</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mozn3gdj-eqnomzcs0</odePageId>
+      <odeBlockId>block-1778006215088-n16if092x</odeBlockId>
+      <blockName>Línea del tiempo</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mozn3gdj-eqnomzcs0</odePageId>
+          <odeBlockId>block-1778006215088-n16if092x</odeBlockId>
+          <odeIdeviceId>idevice-1778006215085-yds7nqtso</odeIdeviceId>
+          <odeIdeviceTypeName>image-gallery</odeIdeviceTypeName>
+          <htmlView><![CDATA[<!-- Idevice Example template start -->
+<div class="exe-image-gallery-template">
+  <!-- Idevice content start -->
+  
+            <div class="imageGallery-IDevice">
+                <div class="imageGallery-body"><div id="imageContainer_0" class="imageContainer"> <a idevice-id="idevice-1778006215085-yds7nqtso" title="" href="{{context_path}}/content/resources/Mapa de la SdA Ecoferiantes (2).png" class="imageLink">  <div class="imageElement">   <img src="{{context_path}}/content/resources/Mapa de la SdA Ecoferiantes (2).png" height="128" width="128" title="" alt="" titlelink="" author="" authorlink="" license="" licenselink=""/>  </div> </a></div>
+                </div>
+            </div>
+  <!-- Idevice content end -->
+</div>
+<!-- Idevice Example template end -->]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778006215085-yds7nqtso","img_0":{"img":"{{context_path}}/content/resources/Mapa de la SdA Ecoferiantes (2).png","thumbnail":"{{context_path}}/content/resources/Mapa de la SdA Ecoferiantes (2).png","title":"","linktitle":"","author":"","linkauthor":"","license":""}}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mozn3gdk-8j3z0s9n8</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>6. Recursos y materiales.</pageName>
+  <odeNavStructureOrder>5</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>6. Recursos y materiales.</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>6. Recursos y materiales.</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mozn3gdk-8j3z0s9n8</odePageId>
+      <odeBlockId>block-1778006568253-3g5plyjmz</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mozn3gdk-8j3z0s9n8</odePageId>
+          <odeBlockId>block-1778006568253-3g5plyjmz</odeBlockId>
+          <odeIdeviceId>idevice-1778006568249-pwbozwi3w</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><strong>Recursos digitales: </strong><br /></p>
+<p>- Canva</p>
+<p>- Padlet</p>
+<p>- Google Sheets</p>
+<p>- Symbaloo</p>
+<p>- Google Forms</p>
+<p><strong></strong></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778006568249-pwbozwi3w","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><strong>Recursos digitales: </strong><br /></p>\n<p>- Canva</p>\n<p>- Padlet</p>\n<p>- Google Sheets</p>\n<p>- Symbaloo</p>\n<p>- Google Forms</p>\n<p><strong></strong></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mozn3gdk-8j3z0s9n8</odePageId>
+      <odeBlockId>block-1778316006594-95iu1f9cp</odeBlockId>
+      <blockName>Galería de imágenes</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mozn3gdk-8j3z0s9n8</odePageId>
+          <odeBlockId>block-1778316006594-95iu1f9cp</odeBlockId>
+          <odeIdeviceId>idevice-1778316006593-cauz9n412</odeIdeviceId>
+          <odeIdeviceTypeName>image-gallery</odeIdeviceTypeName>
+          <htmlView><![CDATA[<!-- Idevice Example template start -->
+<div class="exe-image-gallery-template">
+  <!-- Idevice content start -->
+  
+            <div class="imageGallery-IDevice">
+                <div class="imageGallery-body"><div id="imageContainer_0" class="imageContainer"> <a idevice-id="idevice-1778316006593-cauz9n412" title="" href="{{context_path}}/content/resources/Licencias y seguridad.jpg" class="imageLink">  <div class="imageElement">   <img src="{{context_path}}/content/resources/Licencias y seguridad.jpg" height="128" width="128" title="" alt="" titlelink="" author="" authorlink="" license="" licenselink=""/>  </div> </a></div>
+                </div>
+            </div>
+  <!-- Idevice content end -->
+</div>
+<!-- Idevice Example template end -->]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778316006593-cauz9n412","img_0":{"img":"{{context_path}}/content/resources/Licencias y seguridad.jpg","thumbnail":"{{context_path}}/content/resources/Licencias y seguridad.jpg","title":"","linktitle":"","author":"","linkauthor":"","license":""}}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mozn3gdm-1qps0mcqr</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>7. Instrumentos de evaluación. </pageName>
+  <odeNavStructureOrder>6</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>7. Instrumentos de evaluación. </value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>7. Instrumentos de evaluación. </value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mozn3gdm-1qps0mcqr</odePageId>
+      <odeBlockId>block-1778314916701-roazqotw5</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mozn3gdm-1qps0mcqr</odePageId>
+          <odeBlockId>block-1778314916701-roazqotw5</odeBlockId>
+          <odeIdeviceId>idevice-1778314916700-aksgfma5r</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Ejemplo de una de las actividades propuestas: creación de un mural digital colaborativo mediante Padlet. En esta actividad, el alumnado de 6.º de Educación Primaria realizará una lluvia de ideas sobre problemas ambientales y hábitos de consumo, trabajando de forma conjunta con todo el grupo clase en una única sesión.</p>
+<p><img src="{{context_path}}/content/resources/mceclip0.png" /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778314916700-aksgfma5r","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Ejemplo de una de las actividades propuestas: creación de un mural digital colaborativo mediante Padlet. En esta actividad, el alumnado de 6.º de Educación Primaria realizará una lluvia de ideas sobre problemas ambientales y hábitos de consumo, trabajando de forma conjunta con todo el grupo clase en una única sesión.</p>\n<p><img src=\"{{context_path}}/content/resources/mceclip0.png\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mozn3gdm-1qps0mcqr</odePageId>
+      <odeBlockId>block-1778315369841-v3jia8gub</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mozn3gdm-1qps0mcqr</odePageId>
+          <odeBlockId>block-1778315369841-v3jia8gub</odeBlockId>
+          <odeIdeviceId>idevice-1778315369840-g2t97ufwz</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Otro ejemplo de una de las actividades propuestas: elaboración de un plan de negocio sostenible, en el que el alumnado de 6.º de Educación Primaria calculará presupuestos para un stand (materiales, decoración y costes) y fijará precios de productos teniendo en cuenta los beneficios y la sostenibilidad. La actividad se desarrollará en pequeños grupos durante dos sesiones, utilizando Google Sheets para organizar los datos y realizar los cálculos.</p>
+<p><img src="{{context_path}}/content/resources/Lista de cotejo.jpg" width="1358" height="960" alt="" /><br /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778315369840-g2t97ufwz","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Otro ejemplo de una de las actividades propuestas: elaboración de un plan de negocio sostenible, en el que el alumnado de 6.º de Educación Primaria calculará presupuestos para un stand (materiales, decoración y costes) y fijará precios de productos teniendo en cuenta los beneficios y la sostenibilidad. La actividad se desarrollará en pequeños grupos durante dos sesiones, utilizando Google Sheets para organizar los datos y realizar los cálculos.</p>\n<p><img src=\"{{context_path}}/content/resources/Lista de cotejo.jpg\" width=\"1358\" height=\"960\" alt=\"\" /><br /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mozn3gdn-mpwz7g9jt</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>8. Créditos y licencias.</pageName>
+  <odeNavStructureOrder>7</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>8. Créditos y licencias.</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>9. Créditos y licencias. </value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>8. Créditos y licencias.</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mozn3gdn-mpwz7g9jt</odePageId>
+      <odeBlockId>block-1778006323180-riw7uwd5e</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mozn3gdn-mpwz7g9jt</odePageId>
+          <odeBlockId>block-1778006323180-riw7uwd5e</odeBlockId>
+          <odeIdeviceId>idevice-1778006323177-6pi10i348</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><strong>Autora:</strong> Gloria Díaz.<br /><strong>Etapa: </strong>Educación Primaria.<br /><strong>Curso:</strong> 6º EP.<br /><strong>Proyecto:</strong> SdA Ecoferiantes.<br /><strong>Descripción</strong><br />Situación de Aprendizaje interdisciplinar centrada en la sostenibilidad y el consumo responsable mediante la creación de una Ecoferia escolar.</p>
+<p><strong>Licencia</strong><br />Este recurso se comparte bajo licencia Creative Commons BY-NC-SA 4.0.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778006323177-6pi10i348","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><strong>Autora:</strong> Gloria Díaz.<br /><strong>Etapa: </strong>Educación Primaria.<br /><strong>Curso:</strong> 6º EP.<br /><strong>Proyecto:</strong> SdA Ecoferiantes.<br /><strong>Descripción</strong><br />Situación de Aprendizaje interdisciplinar centrada en la sostenibilidad y el consumo responsable mediante la creación de una Ecoferia escolar.</p>\n<p><strong>Licencia</strong><br />Este recurso se comparte bajo licencia Creative Commons BY-NC-SA 4.0.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+</odeNavStructures>
+</ode>
